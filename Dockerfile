@@ -1,1 +1,1 @@
-FROM --platform=linux/amd64 atendai/evolution-api:v2.2.3
+FROM --platform=linux/amd64 evoapicloud/evolution-api:v2.2.3

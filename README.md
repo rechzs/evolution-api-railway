@@ -14,7 +14,7 @@ Dockerfile minimo para subir a Evolution API no Railway via GitHub repo, forçan
 ## Imagem
 
 ```txt
-atendai/evolution-api:v2.2.3
+evoapicloud/evolution-api:v2.2.3
 ```
 
 ## Env minima para teste
